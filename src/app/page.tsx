@@ -72,9 +72,9 @@ export default function LandingPage() {
               { img: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3DSIXRLvoatWnzKefSFGO3vx7wG/uploaded-1778271936899-w12sow31.jpg", title: "Anam üçün", href: "https://parlaqimzalar.az/book/anam-uchun" }
             ].map((book) => (
               <div key={book.title} className="flex-none w-64 flex flex-col gap-4">
-                <img src={book.img} alt={book.title} className="w-full aspect-[2/3] object-cover rounded-xl shadow-lg" />
+                <img src={book.img} alt={book.title} className="w-full aspect-[2/3] object-cover rounded-2xl shadow-lg" />
                 <h3 className="text-lg font-bold">{book.title}</h3>
-                <a href={book.href} className="inline-block px-6 py-3 border border-current rounded-full text-sm font-semibold hover:bg-black hover:text-white transition-colors duration-200">
+                <a href={book.href} className="inline-flex justify-center items-center px-6 py-3 rounded-2xl text-white font-semibold transition-all duration-300 bg-[#2e2521] hover:bg-[#1a1513] shadow-md">
                     Kitabı al
                 </a>
               </div>

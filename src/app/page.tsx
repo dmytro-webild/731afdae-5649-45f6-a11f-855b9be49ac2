@@ -6,12 +6,11 @@ import ContactCenter from '@/components/sections/contact/ContactCenter';
 import FaqSplitMedia from '@/components/sections/faq/FaqSplitMedia';
 import FooterLogoEmphasis from '@/components/sections/footer/FooterLogoEmphasis';
 import NavbarStyleApple from '@/components/navbar/NavbarStyleApple/NavbarStyleApple';
-import CardStack from '@/components/cardStack/CardStack';
 import SocialProofOne from '@/components/sections/socialProof/SocialProofOne';
 import TestimonialCardTen from '@/components/sections/testimonial/TestimonialCardTen';
 import TextSplitAbout from '@/components/sections/about/TextSplitAbout';
 import HeroSplitTestimonial from '@/components/sections/hero/HeroSplitTestimonial';
-import ButtonTextUnderline from '@/components/button/ButtonTextUnderline';
+import ButtonIconArrow from '@/components/button/ButtonIconArrow';
 
 export default function LandingPage() {
   return (
@@ -63,27 +62,25 @@ export default function LandingPage() {
   </div>
 
   <div id="books" data-section="books">
-    <CardStack
-      title="Kitablar"
-      textboxLayout="default"
-      animationType="depth-3d"
-      mode="buttons"
-      gridVariant="full-width-top-items-bottom-row"
-      className="py-16"
-    >
-      {[ 
-        { img: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3DSIXRLvoatWnzKefSFGO3vx7wG/uploaded-1778271641705-bbkl0z2t.jpg", title: "Həzrət Eşq", href: "https://parlaqimzalar.az/book/hezret-eshq" },
-        { img: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3DSIXRLvoatWnzKefSFGO3vx7wG/uploaded-1778271737804-hspu7ncm.jpg", title: "Kostyumlu Övliya", href: "https://parlaqimzalar.az/book/kostyumlu-ovliya" },
-        { img: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3DSIXRLvoatWnzKefSFGO3vx7wG/uploaded-1778271823316-2v3g1cmx.jpg", title: "Polad necə bərkidi", href: "https://parlaqimzalar.az/book/polad-nece-berkidi" },
-        { img: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3DSIXRLvoatWnzKefSFGO3vx7wG/uploaded-1778271936899-w12sow31.jpg", title: "Anam üçün", href: "https://parlaqimzalar.az/book/anam-uchun" }
-      ].map((book) => (
-        <div key={book.title} className="flex flex-col gap-4 p-4 rounded-xl border border-border/40">
-          <img src={book.img} alt={book.title} className="w-full aspect-[2/3] object-cover rounded-md" />
-          <h3 className="text-xl font-bold tracking-tight">{book.title}</h3>
-          <ButtonTextUnderline text="Kitabı al" href={book.href} />
+      <div className="py-24 overflow-hidden">
+        <div className="max-w-7xl mx-auto px-6">
+          <h2 className="text-4xl font-extrabold mb-12">Kitablar</h2>
+          <div className="flex flex-row overflow-x-auto gap-8 pb-8 no-scrollbar">
+            {[ 
+              { img: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3DSIXRLvoatWnzKefSFGO3vx7wG/uploaded-1778271641705-bbkl0z2t.jpg", title: "Həzrət Eşq", href: "https://parlaqimzalar.az/book/hezret-eshq" },
+              { img: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3DSIXRLvoatWnzKefSFGO3vx7wG/uploaded-1778271737804-hspu7ncm.jpg", title: "Kostyumlu Övliya", href: "https://parlaqimzalar.az/book/kostyumlu-ovliya" },
+              { img: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3DSIXRLvoatWnzKefSFGO3vx7wG/uploaded-1778271823316-2v3g1cmx.jpg", title: "Polad necə bərkidi", href: "https://parlaqimzalar.az/book/polad-nece-berkidi" },
+              { img: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3DSIXRLvoatWnzKefSFGO3vx7wG/uploaded-1778271936899-w12sow31.jpg", title: "Anam üçün", href: "https://parlaqimzalar.az/book/anam-uchun" }
+            ].map((book) => (
+              <div key={book.title} className="flex-none w-64 flex flex-col gap-4">
+                <img src={book.img} alt={book.title} className="w-full aspect-[2/3] object-cover rounded-xl shadow-lg" />
+                <h3 className="text-lg font-bold">{book.title}</h3>
+                <ButtonIconArrow text="Kitabı al" href={book.href} className="w-full justify-center bg-primary text-primary-cta-text" />
+              </div>
+            ))}
+          </div>
         </div>
-      ))}
-    </CardStack>
+      </div>
   </div>
 
   <div id="quotes" data-section="quotes">

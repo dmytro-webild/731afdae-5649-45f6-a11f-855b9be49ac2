@@ -110,10 +110,7 @@ export default function LandingPage() {
 
   <div id="footer" data-section="footer">
       <FooterLogoEmphasis
-      columns={[
-        { items: [{ label: "Haqqında", href: "#about" }, { label: "Kitablar", href: "#books" }] },
-        { items: [{ label: "Privacy Policy", href: "#" }, { label: "Terms", href: "#" }] }
-      ]}
+      columns={[]}
       logoText="İlqar Kamil"
     />
   </div>

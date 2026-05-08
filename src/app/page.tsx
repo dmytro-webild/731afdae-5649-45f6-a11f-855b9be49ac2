@@ -69,10 +69,10 @@ export default function LandingPage() {
       animationType="blur-reveal"
       useInvertedBackground={false}
       products={[
-        { id: "1", brand: "İlqar Kamil", name: "Həzrət Eşq", price: "Mövcuddur", rating: 0, reviewCount: "", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3DSIXRLvoatWnzKefSFGO3vx7wG/uploaded-1778271641705-bbkl0z2t.jpg", onProductClick: () => window.open("https://parlaqimzalar.az/book/hezret-eshq", "_blank") },
-        { id: "2", brand: "İlqar Kamil", name: "Kostyumlu Övliya", price: "Mövcuddur", rating: 0, reviewCount: "", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3DSIXRLvoatWnzKefSFGO3vx7wG/uploaded-1778271737804-hspu7ncm.jpg", onProductClick: () => window.open("https://parlaqimzalar.az/book/kostyumlu-ovliya", "_blank") },
-        { id: "3", brand: "İlqar Kamil", name: "Polad necə bərkidi", price: "Mövcuddur", rating: 0, reviewCount: "", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3DSIXRLvoatWnzKefSFGO3vx7wG/uploaded-1778271823316-2v3g1cmx.jpg", onProductClick: () => window.open("https://parlaqimzalar.az/book/polad-nece-berkidi", "_blank") },
-        { id: "4", brand: "İlqar Kamil", name: "Anam üçün", price: "Mövcuddur", rating: 0, reviewCount: "", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3DSIXRLvoatWnzKefSFGO3vx7wG/uploaded-1778271936899-w12sow31.jpg", onProductClick: () => window.open("https://parlaqimzalar.az/book/anam-uchun", "_blank") }
+        { id: "1", brand: "İlqar Kamil", name: "Həzrət Eşq", price: "Kitabı al", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3DSIXRLvoatWnzKefSFGO3vx7wG/uploaded-1778271641705-bbkl0z2t.jpg", onProductClick: () => window.open("https://parlaqimzalar.az/book/hezret-eshq", "_blank") },
+        { id: "2", brand: "İlqar Kamil", name: "Kostyumlu Övliya", price: "Kitabı al", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3DSIXRLvoatWnzKefSFGO3vx7wG/uploaded-1778271737804-hspu7ncm.jpg", onProductClick: () => window.open("https://parlaqimzalar.az/book/kostyumlu-ovliya", "_blank") },
+        { id: "3", brand: "İlqar Kamil", name: "Polad necə bərkidi", price: "Kitabı al", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3DSIXRLvoatWnzKefSFGO3vx7wG/uploaded-1778271823316-2v3g1cmx.jpg", onProductClick: () => window.open("https://parlaqimzalar.az/book/polad-nece-berkidi", "_blank") },
+        { id: "4", brand: "İlqar Kamil", name: "Anam üçün", price: "Kitabı al", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3DSIXRLvoatWnzKefSFGO3vx7wG/uploaded-1778271936899-w12sow31.jpg", onProductClick: () => window.open("https://parlaqimzalar.az/book/anam-uchun", "_blank") }
       ]}
       title="Kitablar"
       description="Müəllifin nəşr olunmuş əsərləri."

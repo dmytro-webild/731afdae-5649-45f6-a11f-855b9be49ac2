@@ -5,7 +5,6 @@ import ReactLenis from "lenis/react";
 import ContactCenter from '@/components/sections/contact/ContactCenter';
 import FaqSplitMedia from '@/components/sections/faq/FaqSplitMedia';
 import FooterLogoEmphasis from '@/components/sections/footer/FooterLogoEmphasis';
-import HeroSplitDualMedia from '@/components/sections/hero/HeroSplitDualMedia';
 import NavbarStyleApple from '@/components/navbar/NavbarStyleApple/NavbarStyleApple';
 import ProductCardTwo from '@/components/sections/product/ProductCardTwo';
 import SocialProofOne from '@/components/sections/socialProof/SocialProofOne';
@@ -40,19 +39,10 @@ export default function LandingPage() {
     />
   </div>
 
-  <div id="hero" data-section="hero">
-      <HeroSplitDualMedia
-      background={{ variant: "plain" }}
-      title="İlqar Kamil"
-      description="Yazıçı • Psixoloq • Esse müəllifi\nMəqsədim alovlandırmaq deyil, qığılcım yaratmaqdır."
-      rating={5}
-      ratingText="Oxucularımızdan gələn rəylər"
-      tag="Yazıçı"
-      mediaItems={[
-        { imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=hero1", imageAlt: "İlqar Kamil" },
-        { imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=hero2", imageAlt: "İlqar Kamil portret" }
-      ]}
-    />
+  <div id="hero" data-section="hero" className="flex items-center justify-center min-h-[60vh] px-6 text-center">
+      <h1 className="text-5xl md:text-7xl font-bold leading-tight">
+        Məqsədim alovlandırmaq deyil, qığılcım yaratmaqdır.
+      </h1>
   </div>
 
   <div id="about" data-section="about">

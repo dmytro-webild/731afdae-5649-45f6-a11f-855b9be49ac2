@@ -30,26 +30,11 @@ export default function LandingPage() {
   <div id="nav" data-section="nav">
       <NavbarStyleApple
       navItems={[
-        {
-          name: "Haqqında",
-          id: "about",
-        },
-        {
-          name: "Kitablar",
-          id: "books",
-        },
-        {
-          name: "Fikirlər",
-          id: "quotes",
-        },
-        {
-          name: "Çıxışlar",
-          id: "videos",
-        },
-        {
-          name: "Əlaqə",
-          id: "contact",
-        },
+        { name: "Haqqında", id: "about" },
+        { name: "Kitablar", id: "books" },
+        { name: "Fikirlər", id: "quotes" },
+        { name: "Çıxışlar", id: "videos" },
+        { name: "Əlaqə", id: "contact" },
       ]}
       brandName="İlqar Kamil"
     />
@@ -57,33 +42,13 @@ export default function LandingPage() {
 
   <div id="hero" data-section="hero">
       <HeroSplitDualMedia
-      background={{
-        variant: "plain",
-      }}
+      background={{ variant: "plain" }}
       title="İlqar Kamil"
       description="Yazıçı • Psixoloq • Esse müəllifi\nMəqsədim alovlandırmaq deyil, qığılcım yaratmaqdır."
       tag="Müasir Azərbaycan Ədəbiyyatı"
       mediaItems={[
-        {
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=84ckeu",
-          imageAlt: "İlqar Kamilin portreti",
-        },
-        {
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=uwajdx",
-          imageAlt: "İlqar Kamilin fəaliyyətindən bir kadr",
-        },
-        {
-          imageSrc: "asset://new-hero-3",
-          imageAlt: "Yaradıcı yazı mühiti",
-        },
-        {
-          imageSrc: "asset://new-hero-4",
-          imageAlt: "Psixoloji yanaşmaların vizualı",
-        },
-        {
-          imageSrc: "asset://new-hero-5",
-          imageAlt: "Ədəbi ilham mənbəyi",
-        },
+        { imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=84ckeu", imageAlt: "İlqar Kamilin portreti" },
+        { imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=uwajdx", imageAlt: "İlqar Kamilin fəaliyyətindən bir kadr" }
       ]}
       mediaAnimation="blur-reveal"
       rating={5}
@@ -96,9 +61,7 @@ export default function LandingPage() {
       useInvertedBackground={false}
       title="Haqqında"
       description={[
-        "İlqar Kamil yazıçı, psixoloq və esseist olaraq insan psixologiyasının dərinliklərini ədəbi üslubla birləşdirir.",
-        "Onun yaradıcılığı sadəcə məlumatlandırmağa deyil, oxucuda yeni düşüncə qığılcımları yaratmağa xidmət edir.",
-        "Həyatın mürəkkəb suallarına psixoloji və bədii yanaşmalar təqdim edir.",
+        "İlqar Kamil yazıçı, psixoloq və esseist olaraq insan psixologiyasının dərinliklərini ədəbi üslubla birləşdirir.",        "Onun yaradıcılığı sadəcə məlumatlandırmağa deyil, oxucuda yeni düşüncə qığılcımları yaratmağa xidmət edir.",        "Həyatın mürəkkəb suallarına psixoloji və bədii yanaşmalar təqdim edir."
       ]}
     />
   </div>
@@ -107,53 +70,14 @@ export default function LandingPage() {
       <ProductCardTwo
       textboxLayout="split-description"
       gridVariant="asymmetric-60-wide-40-narrow"
+      animationType="blur-reveal"
       useInvertedBackground={false}
       products={[
-        {
-          id: "1",
-          brand: "İlqar Kamil",
-          name: "Həzrət Eşq",
-          price: "Mövcuddur",
-          rating: 5,
-          reviewCount: "120",
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=2ikvdl",
-        },
-        {
-          id: "2",
-          brand: "İlqar Kamil",
-          name: "Kostyumlu Övliya",
-          price: "Mövcuddur",
-          rating: 5,
-          reviewCount: "98",
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=kw61vt",
-        },
-        {
-          id: "3",
-          brand: "İlqar Kamil",
-          name: "Polad necə bərkidi",
-          price: "Mövcuddur",
-          rating: 5,
-          reviewCount: "85",
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=jnfhp9",
-        },
-        {
-          id: "4",
-          brand: "İlqar Kamil",
-          name: "Anam üçün",
-          price: "Mövcuddur",
-          rating: 5,
-          reviewCount: "72",
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=gqxc95",
-        },
-        {
-          id: "5",
-          brand: "İlqar Kamil",
-          name: "Yerlə Göy arasında",
-          price: "Mövcuddur",
-          rating: 5,
-          reviewCount: "65",
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=lh1vzl",
-        },
+        { id: "1", brand: "İlqar Kamil", name: "Həzrət Eşq", price: "Mövcuddur", rating: 5, reviewCount: "120", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=2ikvdl" },
+        { id: "2", brand: "İlqar Kamil", name: "Kostyumlu Övliya", price: "Mövcuddur", rating: 5, reviewCount: "98", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=kw61vt" },
+        { id: "3", brand: "İlqar Kamil", name: "Polad necə bərkidi", price: "Mövcuddur", rating: 5, reviewCount: "85", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=jnfhp9" },
+        { id: "4", brand: "İlqar Kamil", name: "Anam üçün", price: "Mövcuddur", rating: 5, reviewCount: "72", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=gqxc95" },
+        { id: "5", brand: "İlqar Kamil", name: "Yerlə Göy arasında", price: "Mövcuddur", rating: 5, reviewCount: "65", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=lh1vzl" }
       ]}
       title="Kitablar"
       description="Müəllifin nəşr olunmuş əsərləri."
@@ -165,46 +89,11 @@ export default function LandingPage() {
       textboxLayout="default"
       useInvertedBackground={false}
       testimonials={[
-        {
-          id: "q1",
-          title: "İnsan haqqında",
-          quote: "İnsan özünü kəşf etdikcə dünya da dəyişməyə başlayır.",
-          name: "İlqar Kamil",
-          role: "Müəllif",
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=8dhyr6",
-        },
-        {
-          id: "q2",
-          title: "Sevgi fəlsəfəsi",
-          quote: "Eşq, sadəcə bir duyğu deyil, həm də bir qəbul etmə sənətidir.",
-          name: "İlqar Kamil",
-          role: "Müəllif",
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=yffrsv",
-        },
-        {
-          id: "q3",
-          title: "Psixologiya",
-          quote: "Daxili sakitlik, xarici səs-küydən uzaqlaşmaqla deyil, ona dözməyi öyrənməklə gəlir.",
-          name: "İlqar Kamil",
-          role: "Müəllif",
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=5ne7p6",
-        },
-        {
-          id: "q4",
-          title: "Yazıçı həyatı",
-          quote: "Hər bir sətir, bir insanın ömründən keçən hissələrin təzahürüdür.",
-          name: "İlqar Kamil",
-          role: "Müəllif",
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=619948",
-        },
-        {
-          id: "q5",
-          title: "Gələcək",
-          quote: "Qığılcımlarımız, bir gün alova çevriləcək.",
-          name: "İlqar Kamil",
-          role: "Müəllif",
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=si03bk",
-        },
+        { id: "q1", title: "İnsan haqqında", quote: "İnsan özünü kəşf etdikcə dünya da dəyişməyə başlayır.", name: "İlqar Kamil", role: "Müəllif", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=8dhyr6" },
+        { id: "q2", title: "Sevgi fəlsəfəsi", quote: "Eşq, sadəcə bir duyğu deyil, həm də bir qəbul etmə sənətidir.", name: "İlqar Kamil", role: "Müəllif", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=yffrsv" },
+        { id: "q3", title: "Psixologiya", quote: "Daxili sakitlik, xarici səs-küydən uzaqlaşmaqla deyil, ona dözməyi öyrənməklə gəlir.", name: "İlqar Kamil", role: "Müəllif", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=5ne7p6" },
+        { id: "q4", title: "Yazıçı həyatı", quote: "Hər bir sətir, bir insanın ömründən keçən hissələrin təzahürüdür.", name: "İlqar Kamil", role: "Müəllif", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=619948" },
+        { id: "q5", title: "Gələcək", quote: "Qığılcımlarımız, bir gün alova çevriləcək.", name: "İlqar Kamil", role: "Müəllif", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=si03bk" }
       ]}
       title="Seçilmiş fikirlər"
       description="Yaradıcılıqdan və psixologiyadan qısa notlar."
@@ -216,21 +105,9 @@ export default function LandingPage() {
       textboxLayout="split"
       useInvertedBackground={false}
       faqs={[
-        {
-          id: "v1",
-          title: "Psixologiya və cəmiyyət",
-          content: "İlqar Kamilin cəmiyyətdəki psixoloji vəziyyətlər üzrə çıxışları...",
-        },
-        {
-          id: "v2",
-          title: "Yaradıcılıq yolunda",
-          content: "Yazıçı olmaq istəyənlər üçün məsləhətlər və şəxsi təcrübələr.",
-        },
-        {
-          id: "v3",
-          title: "İnsan münasibətləri",
-          content: "Münasibətlərdəki mürəkkəb məqamların psixoloji izahı.",
-        },
+        { id: "v1", title: "Psixologiya və cəmiyyət", content: "İlqar Kamilin cəmiyyətdəki psixoloji vəziyyətlər üzrə çıxışları..." },
+        { id: "v2", title: "Yaradıcılıq yolunda", content: "Yazıçı olmaq istəyənlər üçün məsləhətlər və şəxsi təcrübələr." },
+        { id: "v3", title: "İnsan münasibətləri", content: "Münasibətlərdəki mürəkkəb məqamların psixoloji izahı." }
       ]}
       imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=c06q0h"
       title="Video və çıxışlar"
@@ -243,26 +120,13 @@ export default function LandingPage() {
       <SocialProofOne
       textboxLayout="default"
       useInvertedBackground={false}
-      names={[
-        "Facebook",
-        "YouTube",
-        "Instagram",
-      ]}
+      names={["Facebook", "YouTube", "Instagram"]}
       title="Sosial platformalar"
       description="Bizi sosial şəbəkələrdə izləyin."
       buttons={[
-        {
-          text: "Facebook",
-          href: "https://www.facebook.com/ilqar.kamil",
-        },
-        {
-          text: "YouTube",
-          href: "https://www.youtube.com/user/SuperLoqman",
-        },
-        {
-          text: "Instagram",
-          href: "https://www.instagram.com/ilqar_kamill",
-        },
+        { text: "Facebook", href: "https://www.facebook.com/ilqar.kamil" },
+        { text: "YouTube", href: "https://www.youtube.com/user/SuperLoqman" },
+        { text: "Instagram", href: "https://www.instagram.com/ilqar_kamill" }
       ]}
     />
   </div>
@@ -270,9 +134,7 @@ export default function LandingPage() {
   <div id="contact" data-section="contact">
       <ContactCenter
       useInvertedBackground={false}
-      background={{
-        variant: "plain",
-      }}
+      background={{ variant: "plain" }}
       tag="Əlaqə"
       title="Bizimlə əlaqə saxlayın"
       description="Suallarınız və ya iş təklifləri üçün bizə yazın."
@@ -282,42 +144,9 @@ export default function LandingPage() {
   <div id="footer" data-section="footer">
       <FooterLogoEmphasis
       columns={[
-        {
-          items: [
-            {
-              label: "Haqqında",
-              href: "#about",
-            },
-            {
-              label: "Kitablar",
-              href: "#books",
-            },
-          ],
-        },
-        {
-          items: [
-            {
-              label: "Çıxışlar",
-              href: "#videos",
-            },
-            {
-              label: "Əlaqə",
-              href: "#contact",
-            },
-          ],
-        },
-        {
-          items: [
-            {
-              label: "Privacy Policy",
-              href: "#",
-            },
-            {
-              label: "Terms",
-              href: "#",
-            },
-          ],
-        },
+        { items: [{ label: "Haqqında", href: "#about" }, { label: "Kitablar", href: "#books" }] },
+        { items: [{ label: "Çıxışlar", href: "#videos" }, { label: "Əlaqə", href: "#contact" }] },
+        { items: [{ label: "Privacy Policy", href: "#" }, { label: "Terms", href: "#" }] }
       ]}
       logoText="İlqar Kamil"
     />

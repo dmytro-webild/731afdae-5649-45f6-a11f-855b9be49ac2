@@ -68,7 +68,7 @@ export default function LandingPage() {
       animationType="blur-reveal"
       useInvertedBackground={false}
       products={[
-        { id: "1", brand: "İlqar Kamil", name: "Həzrət Eşq", price: "Mövcuddur", rating: 5, reviewCount: "120", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=2ikvdl" },
+        { id: "1", brand: "İlqar Kamil", name: "Həzrət Eşq", price: "Mövcuddur", rating: 5, reviewCount: "120", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3DSIXRLvoatWnzKefSFGO3vx7wG/uploaded-1778271641705-bbkl0z2t.jpg", onProductClick: () => window.open("https://parlaqimzalar.az/book/hezret-eshq", "_blank") },
         { id: "2", brand: "İlqar Kamil", name: "Kostyumlu Övliya", price: "Mövcuddur", rating: 5, reviewCount: "98", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=kw61vt" },
         { id: "3", brand: "İlqar Kamil", name: "Polad necə bərkidi", price: "Mövcuddur", rating: 5, reviewCount: "85", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=jnfhp9" },
         { id: "4", brand: "İlqar Kamil", name: "Anam üçün", price: "Mövcuddur", rating: 5, reviewCount: "72", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=gqxc95" },

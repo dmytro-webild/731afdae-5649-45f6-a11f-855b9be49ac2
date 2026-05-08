@@ -6,6 +6,8 @@ import FooterLogoEmphasis from '@/components/sections/footer/FooterLogoEmphasis'
 import NavbarStyleApple from '@/components/navbar/NavbarStyleApple/NavbarStyleApple';
 import TextSplitAbout from '@/components/sections/about/TextSplitAbout';
 import HeroSplitTestimonial from '@/components/sections/hero/HeroSplitTestimonial';
+import FeatureCardTwelve from '@/components/sections/feature/FeatureCardTwelve';
+import ButtonIconArrow from '@/components/button/ButtonIconArrow';
 
 export default function LandingPage() {
   return (
@@ -27,6 +29,7 @@ export default function LandingPage() {
       navItems={[
         { name: "Haqqında", id: "about" },
         { name: "Kitablar", id: "books" },
+        { name: "Qapı Psixologiya Mərkəzi", id: "qapi-psixologiya" },
       ]}
       brandName="İlqar Kamil"
     />
@@ -75,6 +78,22 @@ export default function LandingPage() {
           </div>
         </div>
       </div>
+  </div>
+
+  <div id="qapi-psixologiya" data-section="qapi-psixologiya">
+      <FeatureCardTwelve
+        title="Qapı Psixologiya Mərkəzi"
+        description="İlqar Kamil pasiyentlərini Qapı Psixologiya Mərkəzində qəbul edir."
+        textboxLayout="default"
+        animationType="slide-up"
+        useInvertedBackground={true}
+        features={[
+            { id: "phone", label: "Telefon", title: "+994515362736", items: [] },
+            { id: "address", label: "Ünvan", title: "Xətai m/s Afiyəddin Cəlilov küçəsi 26, Blok 3, Mərtəbə 4, Ofis 104", items: [] },
+            { id: "instagram", label: "Instagram", title: "Qapı Psixologiya", items: [], buttons: [{ text: "Instagram profili", href: "https://www.instagram.com/qapi_psixologiyamerkezi/" }] }
+        ]}
+        buttons={[{ text: "Əlaqə saxla", href: "tel:+994515362736" }]}
+      />
   </div>
 
   <div id="social" data-section="social">

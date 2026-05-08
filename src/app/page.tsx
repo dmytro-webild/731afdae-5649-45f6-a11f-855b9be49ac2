@@ -10,6 +10,7 @@ import ProductCardTwo from '@/components/sections/product/ProductCardTwo';
 import SocialProofOne from '@/components/sections/socialProof/SocialProofOne';
 import TestimonialCardTen from '@/components/sections/testimonial/TestimonialCardTen';
 import TextSplitAbout from '@/components/sections/about/TextSplitAbout';
+import HeroSplitTestimonial from '@/components/sections/hero/HeroSplitTestimonial';
 
 export default function LandingPage() {
   return (
@@ -39,10 +40,15 @@ export default function LandingPage() {
     />
   </div>
 
-  <div id="hero" data-section="hero" className="flex items-center justify-center min-h-[60vh] px-6 text-center">
-      <h1 className="text-5xl md:text-7xl font-bold leading-tight">
-        Məqsədim alovlandırmaq deyil, qığılcım yaratmaqdır.
-      </h1>
+  <div id="hero" data-section="hero">
+    <HeroSplitTestimonial
+      title="Məqsədim alovlandırmaq deyil, qığılcım yaratmaqdır."
+      description=" "
+      background={{ variant: 'plain' }}
+      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3DSIXRLvoatWnzKefSFGO3vx7wG/uploaded-1778271478757-q1tgttqg.jpg"
+      imageAlt="İlqar Kamil"
+      testimonials={[]}
+    />
   </div>
 
   <div id="about" data-section="about">

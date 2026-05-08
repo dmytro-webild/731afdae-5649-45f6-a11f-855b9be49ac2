@@ -2,11 +2,9 @@
 
 import { ThemeProvider } from "@/providers/themeProvider/ThemeProvider";
 import ReactLenis from "lenis/react";
-import ContactCenter from '@/components/sections/contact/ContactCenter';
 import FooterLogoEmphasis from '@/components/sections/footer/FooterLogoEmphasis';
 import NavbarStyleApple from '@/components/navbar/NavbarStyleApple/NavbarStyleApple';
 import SocialProofOne from '@/components/sections/socialProof/SocialProofOne';
-import TestimonialCardTen from '@/components/sections/testimonial/TestimonialCardTen';
 import TextSplitAbout from '@/components/sections/about/TextSplitAbout';
 import HeroSplitTestimonial from '@/components/sections/hero/HeroSplitTestimonial';
 
@@ -30,7 +28,6 @@ export default function LandingPage() {
       navItems={[
         { name: "Haqqında", id: "about" },
         { name: "Kitablar", id: "books" },
-        { name: "Əlaqə", id: "contact" },
       ]}
       brandName="İlqar Kamil"
     />
@@ -85,24 +82,14 @@ export default function LandingPage() {
       <SocialProofOne
       textboxLayout="default"
       useInvertedBackground={false}
-      names={["Facebook", "YouTube", "Instagram"]}
+      names={["Facebook", "Instagram", "Instagram"]}
       title="Sosial platformalar"
       description="Bizi sosial şəbəkələrdə izləyin."
       buttons={[
         { text: "Facebook", href: "https://www.facebook.com/ilqar.kamil" },
-        { text: "YouTube", href: "https://www.youtube.com/user/SuperLoqman" },
+        { text: "Instagram", href: "https://www.instagram.com/ilqar_kamill/" },
         { text: "Instagram", href: "https://www.instagram.com/ilqar_kamill/" }
       ]}
-    />
-  </div>
-
-  <div id="contact" data-section="contact">
-      <ContactCenter
-      useInvertedBackground={false}
-      background={{ variant: "plain" }}
-      tag="Əlaqə"
-      title="Bizimlə əlaqə saxlayın"
-      description="Suallarınız və ya iş təklifləri üçün bizə yazın."
     />
   </div>
 
@@ -110,7 +97,6 @@ export default function LandingPage() {
       <FooterLogoEmphasis
       columns={[
         { items: [{ label: "Haqqında", href: "#about" }, { label: "Kitablar", href: "#books" }] },
-        { items: [{ label: "Əlaqə", href: "#contact" }] },
         { items: [{ label: "Privacy Policy", href: "#" }, { label: "Terms", href: "#" }] }
       ]}
       logoText="İlqar Kamil"

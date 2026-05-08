@@ -45,12 +45,6 @@ export default function LandingPage() {
       background={{ variant: "plain" }}
       title="İlqar Kamil"
       description="Yazıçı • Psixoloq • Esse müəllifi\nMəqsədim alovlandırmaq deyil, qığılcım yaratmaqdır."
-      tag="Müasir Azərbaycan Ədəbiyyatı"
-      mediaItems={[
-        { imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=84ckeu", imageAlt: "İlqar Kamilin portreti" },
-        { imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=uwajdx", imageAlt: "İlqar Kamilin fəaliyyətindən bir kadr" }
-      ]}
-      mediaAnimation="blur-reveal"
       rating={5}
       ratingText="Oxucularımızdan gələn rəylər"
     />

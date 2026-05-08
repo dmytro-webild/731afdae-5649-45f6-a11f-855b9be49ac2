@@ -7,7 +7,6 @@ import NavbarStyleApple from '@/components/navbar/NavbarStyleApple/NavbarStyleAp
 import TextSplitAbout from '@/components/sections/about/TextSplitAbout';
 import HeroSplitTestimonial from '@/components/sections/hero/HeroSplitTestimonial';
 import FeatureCardTwelve from '@/components/sections/feature/FeatureCardTwelve';
-import ButtonIconArrow from '@/components/button/ButtonIconArrow';
 
 export default function LandingPage() {
   return (
@@ -37,7 +36,8 @@ export default function LandingPage() {
 
   <div id="hero" data-section="hero">
     <HeroSplitTestimonial
-      title="Məqsədim alovlandırmaq deyil, qığılcım yaratmaqdır."
+      title="«Məqsədim alovlandırmaq deyil, qığılcım yaratmaqdır.»"
+      titleClassName="italic"
       description=" "
       background={{ variant: 'plain' }}
       imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3DSIXRLvoatWnzKefSFGO3vx7wG/uploaded-1778271478757-q1tgttqg.jpg"

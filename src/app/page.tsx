@@ -4,7 +4,6 @@ import { ThemeProvider } from "@/providers/themeProvider/ThemeProvider";
 import ReactLenis from "lenis/react";
 import FooterLogoEmphasis from '@/components/sections/footer/FooterLogoEmphasis';
 import NavbarStyleApple from '@/components/navbar/NavbarStyleApple/NavbarStyleApple';
-import SocialProofOne from '@/components/sections/socialProof/SocialProofOne';
 import TextSplitAbout from '@/components/sections/about/TextSplitAbout';
 import HeroSplitTestimonial from '@/components/sections/hero/HeroSplitTestimonial';
 
@@ -79,18 +78,15 @@ export default function LandingPage() {
   </div>
 
   <div id="social" data-section="social">
-      <SocialProofOne
-      textboxLayout="default"
-      useInvertedBackground={false}
-      names={["Facebook", "Instagram", "YouTube"]}
-      title=""
-      description="Bizi sosial şəbəkələrdə izləyin."
-      buttons={[
-        { text: "Facebook", href: "https://www.facebook.com/ilqar.kamil" },
-        { text: "Instagram", href: "https://www.instagram.com/ilqar_kamill/" },
-        { text: "YouTube", href: "https://www.youtube.com/@ilqarkamil" }
-      ]}
-    />
+      <div className="py-24 px-6 text-center">
+        <h2 className="text-4xl font-extrabold mb-4">Sosial platformalar</h2>
+        <p className="text-lg mb-12 opacity-80">Bizi sosial şəbəkələrdə izləyin.</p>
+        <div className="flex flex-wrap justify-center gap-4">
+          <a href="https://www.facebook.com/ilqar.kamil" className="px-8 py-3 bg-white text-black font-semibold rounded-full shadow hover:opacity-90 transition-opacity">Facebook</a>
+          <a href="https://www.instagram.com/ilqar_kamill/" className="px-8 py-3 bg-white text-black font-semibold rounded-full shadow hover:opacity-90 transition-opacity">Instagram</a>
+          <a href="https://www.youtube.com/@ilqarkamil" className="px-8 py-3 bg-white text-black font-semibold rounded-full shadow hover:opacity-90 transition-opacity">YouTube</a>
+        </div>
+      </div>
   </div>
 
   <div id="footer" data-section="footer">

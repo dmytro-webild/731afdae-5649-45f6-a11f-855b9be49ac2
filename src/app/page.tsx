@@ -6,7 +6,7 @@ import ContactCenter from '@/components/sections/contact/ContactCenter';
 import FaqSplitMedia from '@/components/sections/faq/FaqSplitMedia';
 import FooterLogoEmphasis from '@/components/sections/footer/FooterLogoEmphasis';
 import NavbarStyleApple from '@/components/navbar/NavbarStyleApple/NavbarStyleApple';
-import ProductCardTwo from '@/components/sections/product/ProductCardTwo';
+import ProductCardThree from '@/components/sections/product/ProductCardThree';
 import SocialProofOne from '@/components/sections/socialProof/SocialProofOne';
 import TestimonialCardTen from '@/components/sections/testimonial/TestimonialCardTen';
 import TextSplitAbout from '@/components/sections/about/TextSplitAbout';
@@ -62,21 +62,19 @@ export default function LandingPage() {
   </div>
 
   <div id="books" data-section="books">
-      <ProductCardTwo
-      textboxLayout="split-description"
-      carouselMode="auto"
-      gridVariant="uniform-all-items-equal"
+      <ProductCardThree
+      textboxLayout="default"
+      gridVariant="four-items-2x2-equal-grid"
       animationType="blur-reveal"
       useInvertedBackground={false}
-      products={[
-        { id: "1", brand: "İlqar Kamil", name: "Həzrət Eşq", price: "Kitabı al", rating: 5, reviewCount: "100+", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3DSIXRLvoatWnzKefSFGO3vx7wG/uploaded-1778271641705-bbkl0z2t.jpg", onProductClick: () => window.open("https://parlaqimzalar.az/book/hezret-eshq", "_blank") },
-        { id: "2", brand: "İlqar Kamil", name: "Kostyumlu Övliya", price: "Kitabı al", rating: 5, reviewCount: "80+", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3DSIXRLvoatWnzKefSFGO3vx7wG/uploaded-1778271737804-hspu7ncm.jpg", onProductClick: () => window.open("https://parlaqimzalar.az/book/kostyumlu-ovliya", "_blank") },
-        { id: "3", brand: "İlqar Kamil", name: "Polad necə bərkidi", price: "Kitabı al", rating: 5, reviewCount: "90+", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3DSIXRLvoatWnzKefSFGO3vx7wG/uploaded-1778271823316-2v3g1cmx.jpg", onProductClick: () => window.open("https://parlaqimzalar.az/book/polad-nece-berkidi", "_blank") },
-        { id: "4", brand: "İlqar Kamil", name: "Anam üçün", price: "Kitabı al", rating: 5, reviewCount: "120+", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3DSIXRLvoatWnzKefSFGO3vx7wG/uploaded-1778271936899-w12sow31.jpg", onProductClick: () => window.open("https://parlaqimzalar.az/book/anam-uchun", "_blank") }
-      ]}
       title="Kitablar"
       description="Müəllifin nəşr olunmuş əsərləri."
-      imageClassName="object-cover h-full w-full"
+      products={[
+        { id: "1", name: "Həzrət Eşq", price: "Kitabı al", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3DSIXRLvoatWnzKefSFGO3vx7wG/uploaded-1778271641705-bbkl0z2t.jpg", onProductClick: () => window.open("https://parlaqimzalar.az/book/hezret-eshq", "_blank") },
+        { id: "2", name: "Kostyumlu Övliya", price: "Kitabı al", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3DSIXRLvoatWnzKefSFGO3vx7wG/uploaded-1778271737804-hspu7ncm.jpg", onProductClick: () => window.open("https://parlaqimzalar.az/book/kostyumlu-ovliya", "_blank") },
+        { id: "3", name: "Polad necə bərkidi", price: "Kitabı al", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3DSIXRLvoatWnzKefSFGO3vx7wG/uploaded-1778271823316-2v3g1cmx.jpg", onProductClick: () => window.open("https://parlaqimzalar.az/book/polad-nece-berkidi", "_blank") },
+        { id: "4", name: "Anam üçün", price: "Kitabı al", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3DSIXRLvoatWnzKefSFGO3vx7wG/uploaded-1778271936899-w12sow31.jpg", onProductClick: () => window.open("https://parlaqimzalar.az/book/anam-uchun", "_blank") }
+      ]}
     />
   </div>
 

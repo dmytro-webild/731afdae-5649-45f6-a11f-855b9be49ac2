@@ -64,7 +64,8 @@ export default function LandingPage() {
   <div id="books" data-section="books">
       <ProductCardThree
       textboxLayout="default"
-      gridVariant="four-items-2x2-equal-grid"
+      gridVariant="three-columns-all-equal-width"
+      carouselMode="auto"
       animationType="blur-reveal"
       useInvertedBackground={false}
       title="Kitablar"

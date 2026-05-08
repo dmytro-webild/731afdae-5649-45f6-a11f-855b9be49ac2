@@ -10,7 +10,6 @@ import SocialProofOne from '@/components/sections/socialProof/SocialProofOne';
 import TestimonialCardTen from '@/components/sections/testimonial/TestimonialCardTen';
 import TextSplitAbout from '@/components/sections/about/TextSplitAbout';
 import HeroSplitTestimonial from '@/components/sections/hero/HeroSplitTestimonial';
-import ButtonIconArrow from '@/components/button/ButtonIconArrow';
 
 export default function LandingPage() {
   return (
@@ -75,7 +74,9 @@ export default function LandingPage() {
               <div key={book.title} className="flex-none w-64 flex flex-col gap-4">
                 <img src={book.img} alt={book.title} className="w-full aspect-[2/3] object-cover rounded-xl shadow-lg" />
                 <h3 className="text-lg font-bold">{book.title}</h3>
-                <ButtonIconArrow text="Kitabı al" href={book.href} className="w-full justify-center bg-primary text-primary-cta-text" />
+                <a href={book.href} className="inline-block px-6 py-3 border border-current rounded-full text-sm font-semibold hover:bg-black hover:text-white transition-colors duration-200">
+                    Kitabı al
+                </a>
               </div>
             ))}
           </div>

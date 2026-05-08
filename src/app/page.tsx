@@ -64,7 +64,8 @@ export default function LandingPage() {
   <div id="books" data-section="books">
       <ProductCardTwo
       textboxLayout="split-description"
-      gridVariant="asymmetric-60-wide-40-narrow"
+      carouselMode="auto"
+      gridVariant="uniform-all-items-equal"
       animationType="blur-reveal"
       useInvertedBackground={false}
       products={[
@@ -75,6 +76,7 @@ export default function LandingPage() {
       ]}
       title="Kitablar"
       description="Müəllifin nəşr olunmuş əsərləri."
+      imageClassName="object-cover h-full w-full"
     />
   </div>
 

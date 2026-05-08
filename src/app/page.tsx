@@ -82,13 +82,13 @@ export default function LandingPage() {
       <SocialProofOne
       textboxLayout="default"
       useInvertedBackground={false}
-      names={["Facebook", "Instagram", "Instagram"]}
-      title="Sosial platformalar"
+      names={["Facebook", "Instagram", "YouTube"]}
+      title=""
       description="Bizi sosial şəbəkələrdə izləyin."
       buttons={[
         { text: "Facebook", href: "https://www.facebook.com/ilqar.kamil" },
         { text: "Instagram", href: "https://www.instagram.com/ilqar_kamill/" },
-        { text: "Instagram", href: "https://www.instagram.com/ilqar_kamill/" }
+        { text: "YouTube", href: "https://www.youtube.com/@ilqarkamil" }
       ]}
     />
   </div>

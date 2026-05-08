@@ -47,6 +47,11 @@ export default function LandingPage() {
       description="Yazıçı • Psixoloq • Esse müəllifi\nMəqsədim alovlandırmaq deyil, qığılcım yaratmaqdır."
       rating={5}
       ratingText="Oxucularımızdan gələn rəylər"
+      tag="Yazıçı"
+      mediaItems={[
+        { imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=hero1", imageAlt: "İlqar Kamil" },
+        { imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=hero2", imageAlt: "İlqar Kamil portret" }
+      ]}
     />
   </div>
 

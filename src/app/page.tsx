@@ -3,7 +3,6 @@
 import { ThemeProvider } from "@/providers/themeProvider/ThemeProvider";
 import ReactLenis from "lenis/react";
 import ContactCenter from '@/components/sections/contact/ContactCenter';
-import FaqSplitMedia from '@/components/sections/faq/FaqSplitMedia';
 import FooterLogoEmphasis from '@/components/sections/footer/FooterLogoEmphasis';
 import NavbarStyleApple from '@/components/navbar/NavbarStyleApple/NavbarStyleApple';
 import SocialProofOne from '@/components/sections/socialProof/SocialProofOne';
@@ -31,8 +30,6 @@ export default function LandingPage() {
       navItems={[
         { name: "Haqqında", id: "about" },
         { name: "Kitablar", id: "books" },
-        { name: "Fikirlər", id: "quotes" },
-        { name: "Çıxışlar", id: "videos" },
         { name: "Əlaqə", id: "contact" },
       ]}
       brandName="İlqar Kamil"
@@ -84,38 +81,6 @@ export default function LandingPage() {
       </div>
   </div>
 
-  <div id="quotes" data-section="quotes">
-      <TestimonialCardTen
-      textboxLayout="default"
-      useInvertedBackground={false}
-      testimonials={[
-        { id: "q1", title: "İnsan haqqında", quote: "İnsan özünü kəşf etdikcə dünya da dəyişməyə başlayır.", name: "İlqar Kamil", role: "Müəllif", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=8dhyr6" },
-        { id: "q2", title: "Sevgi fəlsəfəsi", quote: "Eşq, sadəcə bir duyğu deyil, həm də bir qəbul etmə sənətidir.", name: "İlqar Kamil", role: "Müəllif", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=yffrsv" },
-        { id: "q3", title: "Psixologiya", quote: "Daxili sakitlik, xarici səs-küydən uzaqlaşmaqla deyil, ona dözməyi öyrənməklə gəlir.", name: "İlqar Kamil", role: "Müəllif", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=5ne7p6" },
-        { id: "q4", title: "Yazıçı həyatı", quote: "Hər bir sətir, bir insanın ömründən keçən hissələrin təzahürüdür.", name: "İlqar Kamil", role: "Müəllif", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=619948" },
-        { id: "q5", title: "Gələcək", quote: "Qığılcımlarımız, bir gün alova çevriləcək.", name: "İlqar Kamil", role: "Müəllif", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=si03bk" }
-      ]}
-      title="Seçilmiş fikirlər"
-      description="Yaradıcılıqdan və psixologiyadan qısa notlar."
-    />
-  </div>
-
-  <div id="videos" data-section="videos">
-      <FaqSplitMedia
-      textboxLayout="split"
-      useInvertedBackground={false}
-      faqs={[
-        { id: "v1", title: "Psixologiya və cəmiyyət", content: "İlqar Kamilin cəmiyyətdəki psixoloji vəziyyətlər üzrə çıxışları..." },
-        { id: "v2", title: "Yaradıcılıq yolunda", content: "Yazıçı olmaq istəyənlər üçün məsləhətlər və şəxsi təcrübələr." },
-        { id: "v3", title: "İnsan münasibətləri", content: "Münasibətlərdəki mürəkkəb məqamların psixoloji izahı." }
-      ]}
-      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=c06q0h"
-      title="Video və çıxışlar"
-      description="İlqar Kamilin müxtəlif mövzulardakı video çıxışlarını buradan izləyə bilərsiniz."
-      faqsAnimation="slide-up"
-    />
-  </div>
-
   <div id="social" data-section="social">
       <SocialProofOne
       textboxLayout="default"
@@ -126,7 +91,7 @@ export default function LandingPage() {
       buttons={[
         { text: "Facebook", href: "https://www.facebook.com/ilqar.kamil" },
         { text: "YouTube", href: "https://www.youtube.com/user/SuperLoqman" },
-        { text: "Instagram", href: "https://www.instagram.com/ilqar_kamill" }
+        { text: "Instagram", href: "https://www.instagram.com/ilqar_kamill/" }
       ]}
     />
   </div>
@@ -145,7 +110,7 @@ export default function LandingPage() {
       <FooterLogoEmphasis
       columns={[
         { items: [{ label: "Haqqında", href: "#about" }, { label: "Kitablar", href: "#books" }] },
-        { items: [{ label: "Çıxışlar", href: "#videos" }, { label: "Əlaqə", href: "#contact" }] },
+        { items: [{ label: "Əlaqə", href: "#contact" }] },
         { items: [{ label: "Privacy Policy", href: "#" }, { label: "Terms", href: "#" }] }
       ]}
       logoText="İlqar Kamil"

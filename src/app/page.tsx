@@ -79,7 +79,7 @@ export default function LandingPage() {
 
   <div id="social" data-section="social">
       <div className="py-24 px-6 text-center">
-        <h2 className="text-4xl font-extrabold mb-4">Sosial platformalar</h2>
+        <h2 className="text-6xl font-extrabold mb-4">Sosial platformalar</h2>
         <p className="text-lg mb-12 opacity-80">Bizi sosial şəbəkələrdə izləyin.</p>
         <div className="flex flex-wrap justify-center gap-4">
           <a href="https://www.facebook.com/ilqar.kamil" className="px-8 py-3 bg-white text-black font-semibold rounded-full shadow hover:opacity-90 transition-opacity">Facebook</a>
